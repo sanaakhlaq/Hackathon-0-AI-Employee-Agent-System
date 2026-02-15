@@ -1,0 +1,1 @@
+You haven't provided a task for me to summarize or create a plan for. Please provide the task details, and I'll be happy to assist you with a summary and a plan to complete it.
